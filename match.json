@@ -1,12 +1,12 @@
 {
   "home": {
     "logo": "logos/home.png",
-    "name": "Шахтар"
+    "name": "Слован"
   },
   "away": {
     "logo": "logos/away.png",
-    "name": "Кривбас"
+    "name": "Шахтар"
   },
-  "league": "Прем’єр-ліга України",
-  "timestamp": 1796400000000
+  "league": "Ліга чемпіонів УЄФА",
+  "timestamp": 1796838300000
 }
