@@ -1,12 +1,12 @@
 {
   "home": {
     "logo": "logos/home.png",
-    "name": "Слован"
+    "name": "Лейпциг"
   },
   "away": {
     "logo": "logos/away.png",
     "name": "Шахтар"
   },
   "league": "Ліга чемпіонів УЄФА",
-  "timestamp": 1796838300000
+  "timestamp": 1800475200000
 }
